@@ -74,6 +74,35 @@ The visualization compares:
 - Reproduced dabrafenib docking results.
 - Independently generated encorafenib docking results.
 
+- ### Molecular Docking Results
+
+#### Reproduced Dabrafenib Binding Pose
+
+![Dabrafenib Binding Pose](Debrafenib_Low_Sampling.png)
+
+#### Independently Generated Encorafenib Binding Pose
+
+![Encorafenib Binding Pose](Encorafenib_Low_Sampling.png)
+
+### Comparative Analysis
+
+![SwissParam Score Comparison](SwissParam_Comparison.png)
+
+### Central Figure
+
+![SwissDock Central Figure](SwissDock_Central_Figure.png)
+
+### Python Notebook
+
+- [View Python Notebook](SwissDock.ipynb)
+- [Run Notebook in Google Colab](https://colab.research.google.com/github/MissWilson981/Nano-706-Assignment-3/blob/main/SwissDock.ipynb)
+
+### Original Computational Outputs
+
+- [Dabrafenib Docking Results](Dabrafenib_BRAF_Low_Sampling.zip)
+- [Encorafenib Docking Results](Encorafenib_BRAF_Low_Sampling.zip)
+  
+
 ## 7. Scientific Impact
 
 Web-based molecular docking supports structure-based drug discovery by predicting protein–ligand interactions and prioritizing compounds for experimental investigation.
